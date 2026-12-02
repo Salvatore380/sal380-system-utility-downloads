@@ -1,14 +1,14 @@
 {
   "policy": {
     "version": 1,
-    "latestVersion": "3.1.37",
+    "latestVersion": "3.1.38",
     "channel": "stable",
-    "sequence": 159,
-    "issuedAt": "2026-11-27T10:19:47.617Z",
-    "expiresAt": "2027-11-27T10:19:47.617Z",
+    "sequence": 160,
+    "issuedAt": "2026-12-02T16:48:28.818Z",
+    "expiresAt": "2027-12-02T16:48:28.818Z",
     "rolloutPercentage": 100,
     "minimumSupportedVersion": "3.0.0",
-    "installerSha256": "5ef879e2dfa5a03154ede6c5f209946a8a16690032aa2bae77f61c5a6dffa7f5"
+    "installerSha256": "0958645009be826dbe34938dfd25a4e494063a0403cda06b52a479c87a500d99"
   },
-  "signature": "O0NYjktWOhQpPZfzy7GXg7krgvEcQMJc4QNT6TWuqamkPPO2RjOQAYbawPScWBSa95Ylfd0cBZ1uTZ4QDiuzDw=="
+  "signature": "Bx5mTg45A+S7MdI4FbDLOUbaDJCXagd5fqfCedyNjjBKdggs+8FH6f83qfMDGTsg4nKWflA3tenqs4wgke3hDg=="
 }
