@@ -1,8 +1,8 @@
 {
     "schemaVersion":  1,
-    "version":  "3.1.40",
-    "sizeBytes":  221053124,
+    "version":  "3.1.41",
+    "sizeBytes":  221785741,
     "installerName":  "Sal380-System-Utility-Setup-latest-x64.exe",
     "downloadUrl":  "https://github.com/Salvatore380/sal380-system-utility-downloads/releases/latest/download/Sal380-System-Utility-Setup-latest-x64.exe",
-    "sha256":  "b640c658cae6c7aa38f8ebc31fdc3eae8a2f79f7f6f104f96f58c7270f38293e"
+    "sha256":  "c45b461225da218273e05a830bbbe487bfdb35a2ef8ef20bacf2e75840509a8d"
 }
